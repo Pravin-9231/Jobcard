@@ -1,0 +1,52 @@
+@charset "utf-8";
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+}
+
+.container {
+  width: 350px;
+  margin: 100px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+h2 {
+  text-align: center;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+#task-input {
+  flex: 1;
+  padding: 8px;
+}
+
+#add-btn {
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+#task-list li {
+  display: flex;
+  justify-content: space-between;
+  background: #eee;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  padding: 3px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
